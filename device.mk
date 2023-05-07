@@ -165,6 +165,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.opengles.aep.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.opengles.aep.xml
 
+# DisplayConfig
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/displayconfig/display_id_4630946773257169537.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946773257169537.xml
+
 # DisplayFeatures
 PRODUCT_PACKAGES += \
     DisplayFeatures
