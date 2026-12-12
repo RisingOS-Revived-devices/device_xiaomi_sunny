@@ -1,0 +1,11 @@
+//
+// SPDX-FileCopyrightText: 2026 The PixelOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libcamera_malloc_shim",
+    srcs: ["libcamera_malloc_shim.c"],
+    compile_multilib: "64",
+    vendor: true,
+}
