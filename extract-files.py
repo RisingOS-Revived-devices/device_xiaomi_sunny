@@ -63,6 +63,20 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_unlock'),
     'vendor/lib64/libanc_dc_plugin_xiaomi_v2.so': blob_fixup()
         .add_needed('libc++_shared.so'),
+    (
+        'vendor/lib64/libarcsoft_dualcam_refocus_front.so',
+        'vendor/lib64/libarcsoft_dualcam_refocus_rear_t.so',
+        'vendor/lib64/libarcsoft_dualcam_refocus_rear_w.so',
+        'vendor/lib64/libcamera_dirty.so',
+        'vendor/lib64/libmpbase.so',
+    ): blob_fixup()
+        .binary_regex_replace(b'\x00malloc\x00', b'\x00Malloc\x00')
+        .binary_regex_replace(b'\x00calloc\x00', b'\x00Calloc\x00')
+        .binary_regex_replace(b'\x00realloc\x00', b'\x00Realloc\x00')
+        .clear_symbol_version('Malloc')
+        .clear_symbol_version('Calloc')
+        .clear_symbol_version('Realloc')
+        .add_needed('libcamera_malloc_shim.so'),
     ('vendor/lib64/libhvx_interface.so', 'vendor/lib64/libmialgo_rfs.so', 'vendor/lib64/libVDSuperPhotoAPI.so'): blob_fixup()
         .clear_symbol_version('remote_handle_close')
         .clear_symbol_version('remote_handle_invoke')
