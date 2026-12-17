@@ -292,6 +292,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     ApertureSunny \
     CarrierConfigSunny \
+    DeviceAsWebcamSunny \
     DisplayFeaturesSunny \
     FrameworksSunny \
     LauncherSunny \
