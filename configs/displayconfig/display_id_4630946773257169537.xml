@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <displayConfiguration>
-    <!-- Global Brightness-Nit mapping -->
-    <screenBrightnessMap>
+    <!-- Brightness-Nit mapping. The last point is the single HBM level. -->
+    <screenBrightnessMap interpolation="linear">
         <point>
-            <value>0.000732601</value>
-            <nits>2.0</nits>
+            <value>0.0</value>
+            <nits>4.0</nits>
         </point>
         <point>
             <value>0.4998779</value>
-            <nits>500.0</nits>
+            <nits>450.0</nits>
         </point>
         <point>
             <value>1.0</value>
@@ -19,11 +19,10 @@
         <transitionPoint>0.4998779</transitionPoint> <!-- 2047/4095 -->
         <minimumLux>6001</minimumLux>
         <timing>
-            <timeWindowSecs>0</timeWindowSecs>
-            <timeMaxSecs>0</timeMaxSecs>
-            <timeMinSecs>0</timeMinSecs>
+            <timeWindowSecs>1800</timeWindowSecs>
+            <timeMaxSecs>300</timeMaxSecs>
+            <timeMinSecs>60</timeMinSecs>
         </timing>
-        <thermalStatusLimit>moderate</thermalStatusLimit>
         <allowInLowPowerMode>false</allowInLowPowerMode>
     </highBrightnessMode>
 </displayConfiguration>
