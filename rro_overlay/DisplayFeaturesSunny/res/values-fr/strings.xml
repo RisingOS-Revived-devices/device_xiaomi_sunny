@@ -15,6 +15,6 @@
 <resources>
 
     <!-- Display Features -->
-    <string name="display_features_info">Mode anti-scintillement (AFM) réduit la fatigue oculaire en cas de faible luminosité (Remarque : réduit la qualité de l\'image et la reproduction des couleurs)\n\nLe Mode Haute Luminosité (HBM) permet à la luminosité de l\'écran de dépasser les valeurs maximales prédéfinies. Cela améliore la visibilité en plein soleil.\n\nSuperposition FPS affiche la superposition des images par seconde actuelles.</string>
+    <string name="display_features_info">Mode anti-scintillement (AFM) réduit la fatigue oculaire en cas de faible luminosité (Remarque : réduit la qualité de l\'image et la reproduction des couleurs)\n\nSuperposition FPS affiche la superposition des images par seconde actuelles.</string>
 
 </resources>
