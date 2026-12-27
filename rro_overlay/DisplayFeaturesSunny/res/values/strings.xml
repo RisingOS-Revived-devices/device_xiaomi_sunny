@@ -15,6 +15,6 @@
 <resources>
 
     <!-- Display Features -->
-    <string name="display_features_info">Anti-Flicker Mode (AFM) reduces eye strain in low light conditions. (Note: reduces image quality and color production)\n\nHigh Brightness Mode (HBM) allows the display panel brightness to go above the maximums stock value. Which helps in improving visibility in direct sunlight.\n\nFPS Overlay shows overlay with current frames per second.</string>
+    <string name="display_features_info">Anti-Flicker Mode (AFM) reduces eye strain in low light conditions. (Note: reduces image quality and color production)\n\nFPS Overlay shows overlay with current frames per second.</string>
 
 </resources>

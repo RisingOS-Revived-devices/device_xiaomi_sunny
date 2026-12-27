@@ -15,6 +15,6 @@
 <resources>
 
     <!-- Display Features -->
-    <string name="display_features_info">El modo anti parpadeo (AFM) reduce la fatiga visual en condiciones de poca luz. (Nota: reduce la calidad de imagen y la producción de color)\n\nEl modo de alto brillo (HBM) permite que el brillo del panel de la pantalla supere el valor máximo de fábrica. Esto ayuda a mejorar la visibilidad con luz solar directa.\n\nSuperposición de FPS muestra una superposición con los fotogramas por segundo actuales.</string>
+    <string name="display_features_info">El modo anti parpadeo (AFM) reduce la fatiga visual en condiciones de poca luz. (Nota: reduce la calidad de imagen y la producción de color)\n\nSuperposición de FPS muestra una superposición con los fotogramas por segundo actuales.</string>
 
 </resources>
